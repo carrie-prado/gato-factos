@@ -48,7 +48,7 @@ function App() {
     try {
       setIsIndicatorsLoading(true);
 
-      const response = await fetch("https://mindicador.cl/api");
+      const response = await fetch("https://ljoomcxwe4.execute-api.us-east-1.amazonaws.com/stage-test/datos");
       const data = await response.json();
 
       setIndicators(data);
